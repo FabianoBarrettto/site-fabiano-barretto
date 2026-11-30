@@ -87,3 +87,4 @@ Responsável: agente dev-site (subordinado ao coordenador).
 
 ## 2026-11-30 (2)
 - Terreno de 150 m² (Vila Augusta, Viamão): preço baixou de R$ 113.000 para **R$ 105.000** (autorizado pelo Fabiano). Etiqueta trocada para "Baixou o preço" e o valor antigo aparece riscado ("de R$ 113.000") no cartão e na página. Novo campo opcional `valorAnterior` em `dados/imoveis.json` (código em `js/main.js`, estilo em `css/style.css`), documentado em `COMO-CADASTRAR-IMOVEL.md`.
+- Terreno de 360 m² (São Lucas, Viamão): etiqueta trocada para "Baixou o preço" e o valor antigo **R$ 380.000** aparece riscado acima de "a partir de R$ 370.000" (autorizado pelo Fabiano), como no terreno de Vila Augusta.

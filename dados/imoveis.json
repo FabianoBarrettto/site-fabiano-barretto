@@ -468,7 +468,7 @@
    "id": "terreno-360m2-viamao-sao-lucas",
    "categoria": "medio-alto",
    "destaque": true,
-   "etiqueta": "Oportunidade",
+   "etiqueta": "Baixou o preço",
    "titulo": "Terreno de 360 m² em condomínio",
    "tipo": "Terreno",
    "bairro": "São Lucas",
@@ -499,7 +499,8 @@
      "src": "img/imoveis/terreno-360m2-viamao-sao-lucas/04.webp",
      "alt": "Terreno com o sol ao fundo"
     }
-   ]
+   ],
+   "valorAnterior": 380000
   },
   {
    "id": "apartamento-1-dormitorio-jardim-algarve-pronto-2",
