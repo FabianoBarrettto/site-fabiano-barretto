@@ -84,3 +84,6 @@ Responsável: agente dev-site (subordinado ao coordenador).
 
 ## 2026-11-30
 - **Imóvel novo**: Apartamento amplo de 1 dormitório com vaga, Jardim Algarve, Alvorada (MCMV, a partir de R$ 160.000, 32 m², pronto para morar, etiqueta "Última unidade", vaga na matrícula, aceita FGTS e subsídio). 4 fotos do Drive tratadas pela skill (4:3, marca d'água central, sem metadados; sem nome de pasta, número nem endereço; a fachada é foto noturna e foi só levemente clareada), WebP 1200×900 até 200 KB. URL no `sitemap.xml`.
+
+## 2026-11-30 (2)
+- Terreno de 150 m² (Vila Augusta, Viamão): preço baixou de R$ 113.000 para **R$ 105.000** (autorizado pelo Fabiano). Etiqueta trocada para "Baixou o preço" e o valor antigo aparece riscado ("de R$ 113.000") no cartão e na página. Novo campo opcional `valorAnterior` em `dados/imoveis.json` (código em `js/main.js`, estilo em `css/style.css`), documentado em `COMO-CADASTRAR-IMOVEL.md`.

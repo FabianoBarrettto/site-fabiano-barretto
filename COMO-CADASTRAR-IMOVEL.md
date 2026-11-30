@@ -39,6 +39,7 @@ Não use fotos com pessoas, placas de outras imobiliárias, logotipos da Caixa o
 | `titulo` | ex.: "Casa de 2 quartos com pátio" | sim |
 | `tipo` | Casa, Apartamento ou Sobrado | sim |
 | `bairro` / `cidade` | bairro e cidade (o filtro de bairro usa esse nome, então escreva sempre igual) | sim |
+| `valorAnterior` | número em reais: preço antigo, mostrado riscado ("de R$ …") acima do valor atual quando o preço baixou; use junto com a etiqueta "Baixou o preço" | não |
 | `valorAPartir` | número em reais, sem pontos (ex.: `195000`). Sem valor definido, escreva `"consulte"`: o site mostra "Consulte" no card e na página, e o imóvel só aparece na busca com "Qualquer valor" | sim |
 | `quartos`, `banheiros`, `vagas` | números. `vagas` também aceita texto, ex.: `"Vaga rotativa"` (aparece como "Garagem") | sim |
 | `areaM2` | área privativa em m²: número (`48`) ou faixa em texto (`"28 a 32"`) | sim |

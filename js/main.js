@@ -82,7 +82,7 @@
     if (im.areaM2) info.push(esc(im.areaM2) + ' m²');
     if (im.quartos) info.push(esc(im.quartos) + (im.quartos > 1 ? ' quartos' : ' quarto'));
     var alto = categoria(im) === 'medio-alto';
-    var preco = temPreco(im) ? '<p class="imovel-preco">a partir de <strong>' + brl(im.valorAPartir) + '</strong></p>' :
+    var preco = temPreco(im) ? '<p class="imovel-preco">' + (im.valorAnterior ? '<s class="preco-antigo">de ' + brl(im.valorAnterior) + '</s> ' : '') + 'a partir de <strong>' + brl(im.valorAPartir) + '</strong></p>' :
       '<p class="imovel-preco">valor <strong>Consulte</strong></p>';
     return '<a class="imovel-card' + (alto ? ' card-alto' : '') + '" href="imovel.html?id=' + encodeURIComponent(im.id) + '">' +
       '<div class="imovel-foto"><img src="' + esc(img.src) + '" alt="' + esc(img.alt) + '" loading="lazy" width="800" height="600">' +
@@ -322,7 +322,7 @@
       '<span class="eyebrow" style="margin:0">' + esc(NOME_CATEGORIA[categoria(im)]) + '</span>' +
       '<span class="imovel-bairro" style="display:block">' + esc(im.tipo) + ' · ' + esc(im.bairro) + ', ' + esc(im.cidade) + '</span>' +
       '<h1 style="font-size:1.6rem;margin:8px 0 14px">' + esc(im.titulo) + '</h1>' +
-      (temPreco(im) ? '<p class="imovel-preco" style="margin:0">a partir de</p><p class="preco-grande">' + brl(im.valorAPartir) + '</p>' :
+      (temPreco(im) ? (im.valorAnterior ? '<p class="preco-antigo" style="margin:0">de <s>' + brl(im.valorAnterior) + '</s></p>' : '') + '<p class="imovel-preco" style="margin:0">a partir de</p><p class="preco-grande">' + brl(im.valorAPartir) + '</p>' :
         '<p class="imovel-preco" style="margin:0">valor</p><p class="preco-grande">Consulte</p>') +
       '<ul class="ficha">' + fichas.map(function (f) { return '<li>' + esc(f[0]) + '<strong>' + esc(f[1]) + '</strong></li>'; }).join('') + '</ul>' +
       '<a class="btn btn-whatsapp btn-bloco" href="' + waLink(msg) + '" target="_blank" rel="noopener"><img src="img/whatsapp.svg" alt="" width="22" height="22">Quero este imóvel</a>' +

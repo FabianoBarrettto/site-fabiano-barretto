@@ -550,12 +550,12 @@
    "id": "terreno-150m2-viamao-cocao",
    "categoria": "medio-alto",
    "destaque": true,
-   "etiqueta": "Oportunidade",
+   "etiqueta": "Baixou o preço",
    "titulo": "Terreno de 150 m² em condomínio fechado",
    "tipo": "Terreno",
    "bairro": "Vila Augusta",
    "cidade": "Viamão",
-   "valorAPartir": 113000,
+   "valorAPartir": 105000,
    "areaM2": 150,
    "descricao": "Terreno com 7,5 m de frente e 20 m de fundos. Viva em um condomínio fechado, cercado por natureza, com fácil acesso à zona norte de Porto Alegre, hospitais, universidades e centros comerciais.",
    "caracteristicas": [
@@ -601,7 +601,8 @@
      "src": "img/imoveis/terreno-150m2-viamao-cocao/09.webp",
      "alt": "Minimercado em container no condomínio"
     }
-   ]
+   ],
+   "valorAnterior": 113000
   },
   {
    "id": "casa-3-dormitorios-viamao-vila-augusta",

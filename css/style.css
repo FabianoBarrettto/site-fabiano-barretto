@@ -392,3 +392,7 @@ details p{color:var(--texto-suave)}
 .modal-fechar{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:999px;background:#fff;color:var(--marinho);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:1}
 .com-mini-video .site-footer{padding-bottom:228px}
 @media (min-width:900px){.com-mini-video .site-footer{padding-bottom:330px}}
+
+.preco-antigo{color:var(--texto-apoio);font-size:.85rem}
+s.preco-antigo{display:block;text-decoration:line-through}
+p.preco-antigo s{text-decoration:line-through}
