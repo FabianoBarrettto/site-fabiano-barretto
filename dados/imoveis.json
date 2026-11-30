@@ -693,6 +693,46 @@
      "alt": "Quadra de areia do condomínio"
     }
    ]
+  },
+  {
+   "id": "apartamento-1-dormitorio-jardim-algarve-ultima-unidade",
+   "categoria": "mcmv",
+   "destaque": true,
+   "etiqueta": "Última unidade",
+   "titulo": "Apartamento amplo de 1 dormitório com vaga",
+   "tipo": "Apartamento",
+   "bairro": "Jardim Algarve",
+   "cidade": "Alvorada",
+   "valorAPartir": 160000,
+   "quartos": 1,
+   "banheiros": 1,
+   "vagas": "Vaga na matrícula",
+   "areaM2": 32,
+   "descricao": "Apartamento amplo de 1 dormitório com vaga na matrícula. Última unidade disponível no empreendimento.",
+   "caracteristicas": [
+    "Pronto para morar",
+    "Ótima localização",
+    "Vaga na matrícula",
+    "Aceita FGTS e subsídio do Minha Casa Minha Vida"
+   ],
+   "imagens": [
+    {
+     "src": "img/imoveis/apartamento-1-dormitorio-jardim-algarve-ultima-unidade/01.webp",
+     "alt": "Fachada do prédio do apartamento de 1 dormitório no Jardim Algarve, Alvorada, à noite"
+    },
+    {
+     "src": "img/imoveis/apartamento-1-dormitorio-jardim-algarve-ultima-unidade/02.webp",
+     "alt": "Sala e cozinha amplas"
+    },
+    {
+     "src": "img/imoveis/apartamento-1-dormitorio-jardim-algarve-ultima-unidade/03.webp",
+     "alt": "Dormitório com janela"
+    },
+    {
+     "src": "img/imoveis/apartamento-1-dormitorio-jardim-algarve-ultima-unidade/04.webp",
+     "alt": "Banheiro com revestimento decorado"
+    }
+   ]
   }
  ]
 }
