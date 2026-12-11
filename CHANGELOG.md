@@ -88,3 +88,6 @@ Responsável: agente dev-site (subordinado ao coordenador).
 ## 2026-11-30 (2)
 - Terreno de 150 m² (Vila Augusta, Viamão): preço baixou de R$ 113.000 para **R$ 105.000** (autorizado pelo Fabiano). Etiqueta trocada para "Baixou o preço" e o valor antigo aparece riscado ("de R$ 113.000") no cartão e na página. Novo campo opcional `valorAnterior` em `dados/imoveis.json` (código em `js/main.js`, estilo em `css/style.css`), documentado em `COMO-CADASTRAR-IMOVEL.md`.
 - Terreno de 360 m² (São Lucas, Viamão): etiqueta trocada para "Baixou o preço" e o valor antigo **R$ 380.000** aparece riscado acima de "a partir de R$ 370.000" (autorizado pelo Fabiano), como no terreno de Vila Augusta.
+
+## 2026-12-11
+- **Imóvel novo**: Sobrado de 123 m² em condomínio fechado, Vila Augusta, Viamão (médio e alto padrão, etiqueta Lançamento, a partir de R$ 890.000, 3 dormitórios com suíte master e sacada, 3 banheiros, 2 vagas, aceita FGTS, sem citar subsídio). A ficha trazia 213 m² no campo de área; o Fabiano confirmou **123 m²**. 16 fotos do Drive (ordem do Drive, capa = fachada), tratadas pela skill (4:3, marca d'água central, sem metadados; sem nome de condomínio, número nem endereço), WebP 1200×900 até 200 KB. URL no `sitemap.xml`. O outro sobrado (B01, do Tiago) não foi publicado, por pedido.

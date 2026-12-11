@@ -735,6 +735,97 @@
      "alt": "Banheiro com revestimento decorado"
     }
    ]
+  },
+  {
+   "id": "sobrado-3-dormitorios-viamao-vila-augusta",
+   "categoria": "medio-alto",
+   "destaque": true,
+   "etiqueta": "Lançamento",
+   "titulo": "Sobrado de 123 m² em condomínio fechado",
+   "tipo": "Sobrado",
+   "bairro": "Vila Augusta",
+   "cidade": "Viamão",
+   "valorAPartir": 890000,
+   "quartos": 3,
+   "banheiros": 3,
+   "vagas": 2,
+   "areaM2": 123,
+   "descricao": "Sobrado de 123 m² em condomínio fechado em Viamão, com 3 dormitórios, sendo 1 suíte master com sacada privativa, espaço gourmet com churrasqueira e garagem para 2 carros. Acabamentos de primeira linha, aberturas automatizadas e ótima iluminação natural. O condomínio tem segurança 24h, piscina, salão de festas, playground, cancha de futebol e mercadinho.",
+   "caracteristicas": [
+    "Aberturas com automação",
+    "Acabamento de primeira linha",
+    "Fachada moderna",
+    "Suíte master com sacada privativa",
+    "Espaço gourmet com churrasqueira",
+    "Garagem para 2 carros",
+    "Aceita FGTS"
+   ],
+   "imagens": [
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/01.webp",
+     "alt": "Fachada moderna do sobrado em condomínio fechado, Vila Augusta, Viamão"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/02.webp",
+     "alt": "Sala ampla integrada"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/03.webp",
+     "alt": "Sala com portas de vidro para o pátio"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/04.webp",
+     "alt": "Sala e cozinha"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/05.webp",
+     "alt": "Sala e cozinha, outro ângulo"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/06.webp",
+     "alt": "Escada com guarda-corpo de vidro"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/07.webp",
+     "alt": "Escada para o andar de cima"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/08.webp",
+     "alt": "Dormitório"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/09.webp",
+     "alt": "Dormitório"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/10.webp",
+     "alt": "Lavabo"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/11.webp",
+     "alt": "Suíte com porta de vidro para a sacada"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/12.webp",
+     "alt": "Banheiro"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/13.webp",
+     "alt": "Ambiente interno com iluminação natural"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/14.webp",
+     "alt": "Sacada privativa da suíte"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/15.webp",
+     "alt": "Pátio aos fundos com acesso pela cozinha"
+    },
+    {
+     "src": "img/imoveis/sobrado-3-dormitorios-viamao-vila-augusta/16.webp",
+     "alt": "Pátio gramado aos fundos"
+    }
+   ]
   }
  ]
 }
